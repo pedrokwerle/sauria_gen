@@ -29,6 +29,16 @@ from typing import Dict, List, Tuple, Optional, Any
 from pathlib import Path
 import re
 
+import numpy as np
+if not hasattr(np, 'int'):
+    np.int = int
+if not hasattr(np, 'float'):
+    np.float = float
+if not hasattr(np, 'complex'):
+    np.complex = complex
+if not hasattr(np, 'bool'):
+    np.bool = bool
+
 import sys
 
 sys.path.insert(0, str(Path(__file__).parent / 'sauria_ucd' / 'Python'))
