@@ -29,6 +29,10 @@ from typing import Dict, List, Tuple, Optional, Any
 from pathlib import Path
 import re
 
+import sys
+
+sys.path.insert(0, str(Path(__file__).parent / 'sauria_ucd' / 'Python'))
+
 import src.hw_versions as hwv
 import src.sauria_lib as slib
 import src.config_helper as cfg

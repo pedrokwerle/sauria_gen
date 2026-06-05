@@ -1,0 +1,3 @@
+[submodule "sauria_ucd"]
+	path = sauria_ucd
+	url = git@github.com:pedrokwerle/sauria_ucd.git
